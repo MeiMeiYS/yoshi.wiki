@@ -18,8 +18,8 @@ Parties Full CRUD, Join party, chat
 ## [Live Site]
 
 [Goodreads]: https://www.meetup.com/home/
-[Database Schema]: Need to add here
-[Features]: Need to add here
+[Database Schema]: https://github.com/MeiMeiYS/yoshi/wiki/MVP-Feature-List
+[Features]: https://github.com/MeiMeiYS/yoshi/wiki/MVP-Feature-List
 [Scorecard]: https://docs.google.com/spreadsheets/d/1YvX-tMY3kZeqPiC1fFQEdpy4kl_hmf_pbMIrDTswkGw/edit?usp=sharing
 [Live Site]: https://yoshi-gamer-party.herokuapp.com/
 
