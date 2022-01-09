@@ -21,5 +21,5 @@ Parties Full CRUD, Join party, chat
 [Database Schema]: Need to add here
 [Features]: Need to add here
 [Scorecard]: https://docs.google.com/spreadsheets/d/1YvX-tMY3kZeqPiC1fFQEdpy4kl_hmf_pbMIrDTswkGw/edit?usp=sharing
-[Live Site]: Need to add here
+[Live Site]: https://yoshi-gamer-party.herokuapp.com/
 
