@@ -17,7 +17,8 @@ Yoshi, a project inspired by Meetup, is as app where gamers can search for gamin
 * All users can view all parties.  
 
 ## 4. Join party
-* Logged in users can requests to join other people's party.  
+* Logged in users can requests to join other people's party. 
+* Logged in users can see their pending requests.   
 * Logged in users can remove their own requests.  
 * Logged in users can approve other people to join their party.  
 * Logged in users can reject other people to join their party.   
